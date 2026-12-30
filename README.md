@@ -2,8 +2,6 @@
 
 A full-stack, real-time restaurant QR ordering application (**MERN Stack + Socket.IO**) deployed on **Amazon Web Services (AWS)** using a zero-trust, highly available, multi-AZ architecture with zero public exposure for backend compute and load balancing resources.
 
-**Live Production URL:** `https://vibhanshi.store`
-
 ---
 
 ## Architecture Overview
